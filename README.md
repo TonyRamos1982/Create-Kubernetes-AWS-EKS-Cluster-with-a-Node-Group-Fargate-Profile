@@ -162,6 +162,28 @@ and once again give it a name and attach the corresponding eks-node-group-role w
 
 <img width="967" height="361" alt="image" src="https://github.com/user-attachments/assets/41ca3b7f-1105-45cb-84cf-8c329aca959b" />
 
+next we need to set the compute and scaling parameters for the creation of our EC2 instances
+
+<img width="836" height="445" alt="image" src="https://github.com/user-attachments/assets/ac1b2740-a47d-49f3-ad29-89a70082a7e4" />
+
+now we can set the Auto-Scaling configuration, this will give us a minimum of two instances in our node group at all times. 
+
+<img width="687" height="318" alt="image" src="https://github.com/user-attachments/assets/d09e3ccc-0e6b-407b-beb0-cb34ecbae036" />
+
+everything else in this page can be left as default. 
+
+next we configure the network subnets where our nodes will be launched, then configure the remote access via EC2 Key-pair and you can allow ALL IPs to access your nodes as long as they have the EC2 key pair. 
+
+<img width="921" height="560" alt="image" src="https://github.com/user-attachments/assets/327c6080-b97b-418c-bcfd-9650f183d10e" />
+
+now you can finally CREATE our Node Group, and our Node Group is connected to our EKS cluster, you can check the nodes created from our local machine. 
+
+<img width="751" height="71" alt="image" src="https://github.com/user-attachments/assets/c15bfffb-b012-4031-a43f-0ed4373c8630" />
+
+
+
+
+
 
 
 
