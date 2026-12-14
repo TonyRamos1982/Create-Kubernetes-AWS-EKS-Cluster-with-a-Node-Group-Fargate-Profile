@@ -34,7 +34,7 @@ In summary, we are giving the AWS EKS service permission to make changes to our 
 
 ## 2 - Create VPC with Cloudformation Template for Worker Nodes
 
-We need to create an new VPC four cluster because EKS cluster requires an specific kubernetes network configuration and AWS network configuration to work correctly.
+We need to create an new VPC for our new cluster because EKS cluster requires an specific kubernetes network configuration and AWS network configuration to work correctly.
 
 This VPC also will be where our worker nodes will be created and run. 
 
