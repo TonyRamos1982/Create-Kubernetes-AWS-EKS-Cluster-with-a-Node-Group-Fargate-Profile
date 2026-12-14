@@ -123,9 +123,14 @@ $ cat ~/.kube/config
 ```
 <img width="506" height="206" alt="image" src="https://github.com/user-attachments/assets/b1a7c60f-b889-41af-aa24-b5db325b29dc" />
 
+Now we can check the information of our EKS cluster, namespaces and the control-plane endpoint address which should match the one in our aws console.
+
 ```bash
-$ export KUBECONFIG=kubeconfig.yaml
+$ kubectl get nodes
+$ kubectl get ns
+$ kubectl get cluster-info
 ```
+<img width="808" height="233" alt="image" src="https://github.com/user-attachments/assets/200211d5-60d6-4ea0-bc3e-74a5ef72d13a" />
 
 
 
