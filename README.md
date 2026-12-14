@@ -90,12 +90,13 @@ Next we have default services ADD-ONs enable into our EKS cluster that will help
 
 | # | AWS Default ADD-ON services| Description |
 | :--- | :--- | :--- |
-| **1** | Amazon VPC CNI | Enable pod networking within your cluster. |
-| **2** | Core DNS | Enable service discovery within your cluster. |
-| **3** | kube-proxy | Enable service networking within your cluster. |
-| **4** | Node Monitoring Agent | Enable automatic detection of node health issues. |
-| **5** | External DNS | Install external-dns to control DNS records with Kubernetes resources. |
-| **6** | Metrics Server| Install metrics-server to collect cluster-wide resource usage data for autoscaling and monitoring. |
+| **1** | Amazon EKS Pod Identity Agnet | Install EKS Pod Identity Agent to use EKS Pod Identity to grant AWS IAM permissions to pods through Kubernetes service accounts.|
+| **2** | Amazon VPC CNI | Enable pod networking within your cluster. |
+| **3** | Core DNS | Enable service discovery within your cluster. |
+| **4** | kube-proxy | Enable service networking within your cluster. |
+| **5** | Node Monitoring Agent | Enable automatic detection of node health issues. |
+| **6** | External DNS | Install external-dns to control DNS records with Kubernetes resources. |
+| **7** | Metrics Server| Install metrics-server to collect cluster-wide resource usage data for autoscaling and monitoring. |
 
 
 
