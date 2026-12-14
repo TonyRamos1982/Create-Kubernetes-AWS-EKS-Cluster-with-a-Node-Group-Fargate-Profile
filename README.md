@@ -45,6 +45,7 @@ First we will create our VPC stack using CloudFormation, by using the recommende
 [ AWS EKS VPC-stack link](https://docs.aws.amazon.com/eks/latest/userguide/creating-a-vpc.html)
 
 In this VPC stack will be four subnets:
+
 • Two Public Subnets. Its route table has a direct route (0.0.0.0/0) to an Internet Gateway (IGW). Resources placed here can receive a public IPv4 address on top of their private VPC IP and talk directly to the internet.
 • Two Private Subnets. Its route table does not have a direct route to an Internet Gateway. Resources here only have private VPC IPs and cannot be reached directly from the internet.
 <img width="854" height="507" alt="image" src="https://github.com/user-attachments/assets/2522cdec-5995-4da4-98b7-4e330d3761cb" />
