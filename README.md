@@ -18,7 +18,7 @@ Create EKS cluster (Control Plane Nodes). Create Node Group for Worker Nodes and
 - Deploy a sample application to EKS cluster
 - Create Fargate IAM Role for EKS cluster
 
-## 1️⃣ - Create EKS IAM Role
+## 1️⃣ - Create EKS IAM Role 🪪
 
 <img width="1173" height="512" alt="image" src="https://github.com/user-attachments/assets/482ed581-3884-4879-88a0-dc8b5df159e5" />
 
@@ -32,7 +32,7 @@ Then AWS will attach the corresponding policy to this role, in this case it will
 
 In summary, we are giving the AWS EKS service permission to make changes to our aws service via control plane.
 
-## 2️⃣ - Create VPC with Cloudformation Template for Worker Nodes
+## 2️⃣ - Create VPC with Cloudformation Template for Worker Nodes 🌐
 
 We need to create an new VPC for our new cluster because EKS cluster requires an specific kubernetes network configuration and AWS network configuration to work correctly.
 
@@ -62,7 +62,7 @@ You can see many resources created automatically.
 Once our VPC is created make note of the output screen, we will need this information when creating our EKS cluster. We need the security group info, VPC id and subnet IDs
 <img width="1136" height="398" alt="image" src="https://github.com/user-attachments/assets/559ac025-0018-45eb-9529-9899e5a96490" />
 
-## 3️⃣ - Create EKS cluster (Control Plane Nodes)
+## 3️⃣ - Create EKS cluster (Control Plane Nodes) :wheel_of_dharma:
 
 First we will create our EKS cluster, and choose custom configuration. Name your cluster and attach the Cluster IAM Role we created earlier. 
 
@@ -100,7 +100,7 @@ Next we have default services ADD-ONs enable into our EKS cluster that will help
 
 Finally review and create the EKS cluster. 
 
-## 4️⃣ - Create VPC with Cloudformation Template for Worker Nodes
+## 4️⃣ - Connect kubectl to EKS cluster 🔗
 
 
 
