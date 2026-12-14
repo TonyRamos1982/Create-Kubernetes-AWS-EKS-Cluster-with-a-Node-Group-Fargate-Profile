@@ -76,9 +76,27 @@ Next we need to configure the networking setting, by selecting our new VPC creat
 
 <img width="1113" height="536" alt="image" src="https://github.com/user-attachments/assets/032c5b4d-601b-454e-be01-0864cf677d1c" />
 
+Now we need to configure our cluster access via the API-Server in the Control-Plane which will be in the AWS managed VPC. For best practices we will configure Public and Private access.
+
+Private access will allow the control-plane and worker-node plane to be able to communicate between each other internally and the Public access will allow us to be able to reach our cluster via the API-Server in the control plane from our kubectl in our local machine. 
+
 <img width="1375" height="823" alt="image" src="https://github.com/user-attachments/assets/512ae6c3-1ab2-46f0-9d06-b9649d627540" />
 
 <img width="653" height="222" alt="image" src="https://github.com/user-attachments/assets/b864c5b7-a086-4423-9977-0c45de754ce8" />
+
+Optionally you can enable Promethous or CloudWatch for logging from the control plane. 
+
+Next we have default services ADD-ONs enable into our EKS cluster that will help us run the cluster. 
+
+| # | AWS Default ADD-ON services|
+| :--- | :--- | :--- |
+| **1** | Amazon VPC CNI | Enable pod networking within your cluster. |
+| **2** | Core DNS | Enable service discovery within your cluster. |
+| **3** | kube-proxy | Enable service networking within your cluster. |
+| **4** | Node Monitoring Agent | Enable automatic detection of node health issues. |
+| **5** | External DNS | Install external-dns to control DNS records with Kubernetes resources. |
+| **6** | Metrics Server| Install metrics-server to collect cluster-wide resource usage data for autoscaling and monitoring. |
+
 
 
 
