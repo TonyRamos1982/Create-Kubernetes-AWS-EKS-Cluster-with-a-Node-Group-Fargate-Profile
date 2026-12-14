@@ -51,7 +51,7 @@ In this VPC stack will be four subnets:
 • Two Private Subnets. Its route table does not have a direct route to an Internet Gateway. Resources here only have private VPC IPs and cannot be reached directly from the internet.
 <img width="854" height="507" alt="image" src="https://github.com/user-attachments/assets/2522cdec-5995-4da4-98b7-4e330d3761cb" />
 
-The control plane will assign the kurbenetes components into their corresponding public or private routed subnets. 
+The control plane will assign the kurbenetes components into their corresponding private or public routed subnets. 
 
 <img width="1130" height="554" alt="image" src="https://github.com/user-attachments/assets/b9277eb6-9847-4850-83a2-8c963b5ee7ef" />
 
