@@ -134,7 +134,21 @@ $ kubectl get cluster-info
 
 ## 5️⃣ - Create EC2 IAM Role for Node Group 🪪
 
-<img width="801" height="536" alt="image" src="https://github.com/user-attachments/assets/8b501850-374a-4782-a109-3fcf0637ec7a" />
+<img width="601" height="336" alt="image" src="https://github.com/user-attachments/assets/8b501850-374a-4782-a109-3fcf0637ec7a" />
+
+Kubelet is the primary node agent in every POD that will need the EC2 IAM Role for our Node Group to run the necessary processes acting like a manager receiving instructions from the control plane.
+
+Now lets create our EC2 role in our AWS console
+
+<img width="1107" height="745" alt="image" src="https://github.com/user-attachments/assets/16307cdd-d6e9-4031-88d4-22065c5c1633" />
+
+Now add the permission policies:
+
+| # | Policy | Description |
+| :--- | :--- | :--- |
+| **1** | AmazonEKSWorkerNodePolicy | grants access to EC2 instances|
+| **2** | AmazonEC2ContainerRegistryReadOnly | grants access for the pods to pull image from the AWS Container Registry |
+| **3** | Amazon_EKS_CNI_Policy| Grants internal networking privileges |
 
 
 
