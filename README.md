@@ -102,6 +102,25 @@ Finally review and create the EKS cluster.
 
 ## 4️⃣ - Connect kubectl to EKS cluster 🔗
 
+Now we can connect to our EKS cluster API server in the control plane via kubectl regardless if we have any workder nodes running yet.
+
+First we need to created a kubeconfig.yaml file for our newly created EKS cluster, assuming you have your AWS CLI connected from your local machine to your AWS via access key created. 
+Check the aws configuration to confirm you are in the same region as your eks cluster and then update your kubeconfig by adding the name of the new EKS cluster
+
+```bash
+$ aws configure list
+$ aws eks update-kubeconfig --name eks-cluster-test
+```
+<img width="858" height="137" alt="image" src="https://github.com/user-attachments/assets/a228b344-d964-424c-a7eb-18d335d3e74d" />
+
+
+```bash
+$ export KUBECONFIG=kubeconfig.yaml
+$ kubectl create namespace microservices
+$ kubectl apply -f config.yaml -n microservices
+$ kubectl get svc -n microservices
+```
+
 
 
 
