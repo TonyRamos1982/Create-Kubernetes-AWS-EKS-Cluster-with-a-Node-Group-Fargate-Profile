@@ -188,6 +188,8 @@ NOTE: In order to run PODS we need the required components to be installed in th
 | **2** | kubeproxy | A network proxy that runs on every node (as a DaemonSet Pod in kube-system)|
 | **3** | kubectl | the node agent that talks to the EKS control plane and tells the container runtime which containers to start or stop on that specific EC2 worker node |
 
+## 7️⃣ - Configure Auto-Scaling of worker nodes
+
 
 
 
