@@ -88,7 +88,7 @@ Optionally you can enable Promethous or CloudWatch for logging from the control 
 
 Next we have default services ADD-ONs enable into our EKS cluster that will help us run the cluster. 
 
-| # | AWS Default ADD-ON services|
+| # | AWS Default ADD-ON services| Description |
 | :--- | :--- | :--- |
 | **1** | Amazon VPC CNI | Enable pod networking within your cluster. |
 | **2** | Core DNS | Enable service discovery within your cluster. |
