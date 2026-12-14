@@ -193,15 +193,14 @@ NOTE: In order to run PODS we need the required components to be installed in th
 ## 7️⃣ - Configure Auto-Scaling of worker nodes
 
 
-## 8️⃣ - Deploy a sample application to EKS cluster
+## 8️⃣ - Deploy a sample application to EKS cluster 🖥️
 
 
-## 9️⃣ - Create Fargate IAM Role
+## 9️⃣ - Create Fargate IAM Role 🟠🪪
 
-## 🔟 - Create Fargate Profile
+## 🔟 - Create Fargate Profile 🟠👤
 
-## ⓫   Deploy an example application to EKS cluster using
-Fargate pro
+## 1️⃣1️⃣  Deploy an example application to EKS cluster using Fargate Profile 🟠 🏗️
 
 
 
