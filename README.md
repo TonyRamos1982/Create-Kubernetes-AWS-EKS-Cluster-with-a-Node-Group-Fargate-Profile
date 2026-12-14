@@ -132,7 +132,7 @@ $ kubectl get cluster-info
 ```
 <img width="808" height="233" alt="image" src="https://github.com/user-attachments/assets/200211d5-60d6-4ea0-bc3e-74a5ef72d13a" />
 
-## :5: - Create EC2 IAM Role for Node Group 🪪
+## 5️⃣ - Create EC2 IAM Role for Node Group 🪪
 
 
 
