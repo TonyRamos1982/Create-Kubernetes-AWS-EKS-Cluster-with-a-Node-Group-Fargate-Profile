@@ -142,13 +142,25 @@ Now lets create our EC2 role in our AWS console
 
 <img width="1107" height="745" alt="image" src="https://github.com/user-attachments/assets/16307cdd-d6e9-4031-88d4-22065c5c1633" />
 
-Now add the permission policies:
+Now add the following policy permission to the role:
 
 | # | Policy | Description |
 | :--- | :--- | :--- |
 | **1** | AmazonEKSWorkerNodePolicy | grants access to EC2 instances|
 | **2** | AmazonEC2ContainerRegistryReadOnly | grants access for the pods to pull image from the AWS Container Registry |
 | **3** | Amazon_EKS_CNI_Policy| Grants internal networking privileges |
+
+Name your role and create. 
+
+<img width="1026" height="313" alt="image" src="https://github.com/user-attachments/assets/efe135f3-0d33-420f-8aad-fadd7bcd55f7" />
+
+## 6️⃣ - Create Node Group for Worker Nodes and attach to EKS cluster
+
+Now go to your EKS cluster section, click on your cluster name and under compute, ADD NODE GROUP
+
+and once again give it a name and attach the corresponding eks-node-group-role we created earlier
+
+<img width="967" height="361" alt="image" src="https://github.com/user-attachments/assets/41ca3b7f-1105-45cb-84cf-8c329aca959b" />
 
 
 
