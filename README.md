@@ -16,7 +16,9 @@ Create EKS cluster (Control Plane Nodes). Create Node Group for Worker Nodes and
 - Create Node Group for Worker Nodes and attach to EKS cluster
 - Configure Auto-Scaling of worker nodes
 - Deploy a sample application to EKS cluster
-- Create Fargate IAM Role for EKS cluster
+- Create Fargate IAM Role 
+- Create Fargate Profile 
+- Deploy sample application to EKS cluster using Fargate Profile
 
 ## 1️⃣ - Create EKS IAM Role 🪪
 
@@ -190,6 +192,16 @@ NOTE: In order to run PODS we need the required components to be installed in th
 
 ## 7️⃣ - Configure Auto-Scaling of worker nodes
 
+
+## 8️⃣ - Deploy a sample application to EKS cluster
+
+
+## 9️⃣ - Create Fargate IAM Role
+
+## 🔟 - Create Fargate Profile
+
+## ⓫   Deploy an example application to EKS cluster using
+Fargate pro
 
 
 
