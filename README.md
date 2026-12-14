@@ -1,4 +1,4 @@
-# Create-Kubernetes-AWS-EKS-Cluster-with-a-Node-Group-Fargate-Profile
+# Create-Kubernetes-AWS-EKS-Cluster-with-a-Node-Group-&-Fargate-Profile
 Create EKS cluster (Control Plane Nodes). Create Node Group for Worker Nodes and attach to EKS cluster. Create Fargate profile and deploy sample application.
 
 ## Technologies Used:
