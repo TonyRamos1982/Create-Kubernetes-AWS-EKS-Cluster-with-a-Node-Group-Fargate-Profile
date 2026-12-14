@@ -180,6 +180,14 @@ now you can finally CREATE our Node Group, and our Node Group is connected to ou
 
 <img width="751" height="71" alt="image" src="https://github.com/user-attachments/assets/c15bfffb-b012-4031-a43f-0ed4373c8630" />
 
+NOTE: In order to run PODS we need the required components to be installed in the nodes first, and this is achieved automatically when we use NODE GROUP.  
+
+| # | Core components | Description |
+| :--- | :--- | :--- |
+| **1** | Container runtime  | pulls container images from registries, and manages the actual containers on the EC2 instance's Linux kernel. |
+| **2** | kubeproxy | A network proxy that runs on every node (as a DaemonSet Pod in kube-system)|
+| **3** | kubectl | the node agent that talks to the EKS control plane and tells the container runtime which containers to start or stop on that specific EC2 worker node |
+
 
 
 
