@@ -134,6 +134,8 @@ $ kubectl get cluster-info
 
 ## 5️⃣ - Create EC2 IAM Role for Node Group 🪪
 
+<img width="901" height="736" alt="image" src="https://github.com/user-attachments/assets/8b501850-374a-4782-a109-3fcf0637ec7a" />
+
 
 
 
