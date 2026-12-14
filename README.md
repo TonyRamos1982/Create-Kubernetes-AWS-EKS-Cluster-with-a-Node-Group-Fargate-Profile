@@ -59,8 +59,30 @@ Now we can create our VCP using cloudformation stack by giving it a name, then r
 You can see many resources created automatically. 
 <img width="1266" height="862" alt="image" src="https://github.com/user-attachments/assets/ef627fc6-a1cb-492b-810d-d66fbec83b1e" />
 
-Make note of the output screen, we will need this information when creating our EKS cluster. We need the security group info, VPC id and subnet IDs
+Once our VPC is created make note of the output screen, we will need this information when creating our EKS cluster. We need the security group info, VPC id and subnet IDs
 <img width="1136" height="398" alt="image" src="https://github.com/user-attachments/assets/559ac025-0018-45eb-9529-9899e5a96490" />
+
+## 3 - Create EKS cluster (Control Plane Nodes)
+
+First we will create our EKS cluster, and choose custom configuration. Name your cluster and attach the Cluster IAM Role we created earlier. 
+
+<img width="1127" height="658" alt="image" src="https://github.com/user-attachments/assets/2f6b9e24-d1a2-4bf0-b009-927b3f027e66" />
+
+Next we will configure for the cluster to be access via EKS API and config-map:
+
+<img width="556" height="301" alt="image" src="https://github.com/user-attachments/assets/51751a4e-2aaa-40e7-b7c7-4fc2e57350cb" />
+
+Next we need to configure the networking setting, by selecting our new VPC created, as well as the four subnets created using the cloudformation stack template and also the correct corresponding security group for our new VPC. 
+
+<img width="1113" height="536" alt="image" src="https://github.com/user-attachments/assets/032c5b4d-601b-454e-be01-0864cf677d1c" />
+
+<img width="1375" height="823" alt="image" src="https://github.com/user-attachments/assets/512ae6c3-1ab2-46f0-9d06-b9649d627540" />
+
+<img width="653" height="222" alt="image" src="https://github.com/user-attachments/assets/b864c5b7-a086-4423-9977-0c45de754ce8" />
+
+
+
+
 
 
 
