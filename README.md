@@ -193,10 +193,15 @@ NOTE: In order to run PODS we need the required components to be installed in th
 ## 7️⃣ - Configure Cluster Autoscaling for Node-Group worker nodes
 
 We will now create an Kubernetes add-on component Cluster Autoscaler (CA) and tells your AWS EC2 Auto Scaling Group (node group) to spin up more EC2 worker nodes. The AWS node-group autoscaler group defines the node boundaries but it doesn't actually add or run the nodes in the cluster. 
+
 :white_check_mark:
+
 :white_check_mark:
+
 :white_check_mark:
+
 :white_check_mark:
+
 :white_check_mark:
 
 
