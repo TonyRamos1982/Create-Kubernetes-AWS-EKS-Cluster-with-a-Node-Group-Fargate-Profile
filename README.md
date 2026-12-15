@@ -194,15 +194,34 @@ NOTE: In order to run PODS we need the required components to be installed in th
 
 We will now create an Kubernetes add-on component Cluster Autoscaler (CA) and tells your AWS EC2 Auto Scaling Group (node group) to spin up more EC2 worker nodes. The AWS node-group autoscaler group defines the node boundaries but it doesn't actually add or run the nodes in the cluster. 
 
-:white_check_mark:
+Here we see our autoscaling group name, in our Node Group details 
+
+<img width="333" height="92" alt="image" src="https://github.com/user-attachments/assets/7ff4970f-e24b-4e7f-bce4-9db301bbd942" />
+
+:white_check_mark: First we need to establish trust between our Cluster-Autoscaler service and the AWS API service to able to create or delete the necessary worker nodes. 
+
+- We need to set up OIDC = OpenID Connect  which is a simple identity layer on tope of OAuth 2.0
+- In our cluster info page, we can get the OpenID connect URL
+<img width="340" height="217" alt="image" src="https://github.com/user-attachments/assets/4bb24279-56ff-43af-8ad1-86cd3744f555" />
+- We need to user this URL to add a new Identity provider type as OpenID Connect under IAM-->Identity Providers then click ADD-Provider
+- make sure to paste the URL and set the audience
+  <img width="1360" height="376" alt="image" src="https://github.com/user-attachments/assets/c5e8e5f7-940e-406d-89dc-3208ceaa8767" />
+- now we can create the new role for our kubernetes cluster as a Web Identity since a k8 is a third party service
+  <img width="1124" height="528" alt="image" src="https://github.com/user-attachments/assets/f526810f-f4a4-4b48-8cb6-71c1143c012b" />
+- next attach our ClusterAutoscalerPolicy to our web identity role
+- name and create your new role
+  <img width="1366" height="498" alt="image" src="https://github.com/user-attachments/assets/5541a3e7-b134-4f4d-9ea5-d9345ca11798" />
+
+
+
+
+:white_check_mark: Create custom policy with specific parameters from the custom-policy.json file. Make note of the permission we have in this policy related to EC2 instances. 
+<img width="1021" height="588" alt="image" src="https://github.com/user-attachments/assets/96039b1e-5fb6-4502-a189-b3209fbc401f" />
+
 
 :white_check_mark:
 
-:white_check_mark:
-
-:white_check_mark:
-
-:white_check_mark:
+:white_check_mark: Deploy Cluster Autscaler
 
 
 
