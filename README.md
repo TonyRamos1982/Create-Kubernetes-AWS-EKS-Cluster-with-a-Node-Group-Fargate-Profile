@@ -225,18 +225,27 @@ we are configuring this policy for our new EKS Service role
   
 - Attach the ClusterAutoscalerPolicy then name and create your new role EKSServiceAccountRole
   <img width="1366" height="498" alt="image" src="https://github.com/user-attachments/assets/5541a3e7-b134-4f4d-9ea5-d9345ca11798" />
+
 - Lasting we need to make sure the AWS auto scaling group has the right TAGS, these tags are used for the EKS autoscaler component to community with the AWS Auto Scaling group
+
 - k8s.io/cluster-autoscaler/eks-cluster-test
+
 - k8s.io/cluster-autoscaler/enabled
 
   <img width="1297" height="536" alt="image" src="https://github.com/user-attachments/assets/df62a32a-5ffa-485b-8ec2-29382baab424" />
 
 :white_check_mark: Deploy Cluster AutoScaler component with the cluster-autoscaler-autodiscover.yaml file.
+
 - Inspect the file and make note of the Kind: Deployment, how many replicas: 1 and the tags under the command section.
+
 - These are the same tags in the AWS autoscaling group
+
 <img width="835" height="138" alt="image" src="https://github.com/user-attachments/assets/53f8f122-7793-44de-8821-13755e475c02" />
+
 - Before we can deploy our Cluster Autoscaler component we need to make some changes to our manifests file.
+
 - First in the serviceaccount section we need to link it to the EKSServiceAccountRole, so our autoscaler component can assume this role.
+
 -  Add the role ARN under annotations.
   <img width="1025" height="254" alt="image" src="https://github.com/user-attachments/assets/af80273c-7b7c-47fb-92aa-46079e2d4a64" />
 <img width="642" height="188" alt="image" src="https://github.com/user-attachments/assets/28a1f96d-b2db-4331-a768-e1bff53ef5d3" />
