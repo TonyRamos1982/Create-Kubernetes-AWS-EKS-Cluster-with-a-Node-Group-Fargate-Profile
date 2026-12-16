@@ -279,6 +279,12 @@ $ kubectl apply -f cluster-autoscaler-autodiscover.yaml
 
 <img width="613" height="143" alt="image" src="https://github.com/user-attachments/assets/2d6d999f-a6ec-445f-8fe4-d735f15d438c" />
 
+- now the autoscaler is running in our cluster, we can check the pods
+
+```bash
+$ kubectl get pod -n kube-sytem
+```
+
 
 
 
