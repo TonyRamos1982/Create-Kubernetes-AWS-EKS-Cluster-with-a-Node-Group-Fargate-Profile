@@ -250,7 +250,18 @@ we are configuring this policy for our new EKS Service role
   <img width="1025" height="254" alt="image" src="https://github.com/user-attachments/assets/af80273c-7b7c-47fb-92aa-46079e2d4a64" />
 <img width="642" height="188" alt="image" src="https://github.com/user-attachments/assets/28a1f96d-b2db-4331-a768-e1bff53ef5d3" />
 
-- 
+- next under deployment we need add an annotation to prevent the autoscaler from evicting himself from the cluster
+
+<img width="503" height="354" alt="image" src="https://github.com/user-attachments/assets/ead7b6b9-4aae-493d-93d5-286c4f49ea66" />
+
+- Finally we need to add our cluster name in the deployment under the commands section:
+
+ <img width="847" height="133" alt="image" src="https://github.com/user-attachments/assets/4bd81345-d69c-43bd-91f2-20585d94e486" />
+
+
+
+
+
 
 
 
