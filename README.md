@@ -266,17 +266,18 @@ we are configuring this policy for our new EKS Service role
 
 - we can find the corresponding kubernetes-autoscaler version in the official Githug kubernetes/autoscaler page under tags
 
-<img width="540" height="48" alt="image" src="https://github.com/user-attachments/assets/7ffa93cf-14e7-4b8b-85b0-1d3dfcd93564" />
-
-- finally define the correct region where you cluster is running in AWS, in my case is us-east-2
+- finally define the correct region where you cluster is running in AWS, in my case is us-east-2, we can see those two changes here
 
 <img width="551" height="105" alt="image" src="https://github.com/user-attachments/assets/60c591b4-5230-4abb-8154-f336cc7c8e1e" />
 
+:white_check_mark: Now finally we can deploy our autoscaler component
 
-  
+```bash
+$ kubectl apply -f cluster-autoscaler-autodiscover.yaml
+```
+- then we can check our deployment in the kube-system namespace
 
-
-
+<img width="613" height="143" alt="image" src="https://github.com/user-attachments/assets/2d6d999f-a6ec-445f-8fe4-d735f15d438c" />
 
 
 
