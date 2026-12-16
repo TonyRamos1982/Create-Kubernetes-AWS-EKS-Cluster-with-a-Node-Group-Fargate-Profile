@@ -204,9 +204,11 @@ Here we see our autoscaling group name, in our Node Group details
 we are configuring this policy for our new EKS Service role
 <img width="1021" height="588" alt="image" src="https://github.com/user-attachments/assets/96039b1e-5fb6-4502-a189-b3209fbc401f" />
 
-:white_check_mark: First we need to establish trust between our Cluster-Autoscaler service and the AWS API service to able to create or delete the necessary worker nodes. 
+:white_check_mark: Before we create our new role and attach our custom to it. We need to establish trust between our EKS Cluster service and the AWS IAM service.
 
-- We need to set up OIDC = OpenID Connect  which is a simple identity layer on top of OAuth 2.0
+- we need to do this so our autoscaler pod can authenticate with the aws api and do the autoscaling. 
+
+- First we need to set up OIDC = OpenID Connect  which is a simple identity layer on top of OAuth 2.0
 - In our cluster info page, we can get the OpenID connect URL
 <img width="340" height="217" alt="image" src="https://github.com/user-attachments/assets/4bb24279-56ff-43af-8ad1-86cd3744f555" />
 
@@ -218,16 +220,19 @@ we are configuring this policy for our new EKS Service role
 :white_check_mark: now we can create the new role for our kubernetes cluster as a Web Identity since a k8s is a third party service
 - AWS classifies kubernetes cluster as a third party identity service since its a external open source service rather than a native AWS IAM identity
   <img width="1124" height="528" alt="image" src="https://github.com/user-attachments/assets/f526810f-f4a4-4b48-8cb6-71c1143c012b" />
+
+
   
-- name and create your new role
+- Attach the ClusterAutoscalerPolicy then name and create your new role EKSServiceAccountRole
   <img width="1366" height="498" alt="image" src="https://github.com/user-attachments/assets/5541a3e7-b134-4f4d-9ea5-d9345ca11798" />
+- Lasting we need to make sure the AWS auto scaling group has the right TAGS, these tags are used for the EKS autoscaler component to community with the AWS Auto Scaling group
+- k8s.io/cluster-autoscaler/eks-cluster-test
+- k8s.io/cluster-autoscaler/enabled
 
+  <img width="1297" height="536" alt="image" src="https://github.com/user-attachments/assets/df62a32a-5ffa-485b-8ec2-29382baab424" />
 
-
-- Now att
-:white_check_mark:
-
-:white_check_mark: Deploy Cluster Autscaler
+:white_check_mark: Deploy Cluster AutoScaler component with the yaml file. 
+- 
 
 
 
