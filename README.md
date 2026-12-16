@@ -200,7 +200,7 @@ Here we see our autoscaling group name, in our Node Group details
 
 :white_check_mark: First we need to establish trust between our Cluster-Autoscaler service and the AWS API service to able to create or delete the necessary worker nodes. 
 
-- We need to set up OIDC = OpenID Connect  which is a simple identity layer on tope of OAuth 2.0
+- We need to set up OIDC = OpenID Connect  which is a simple identity layer on top of OAuth 2.0
 - In our cluster info page, we can get the OpenID connect URL
 <img width="340" height="217" alt="image" src="https://github.com/user-attachments/assets/4bb24279-56ff-43af-8ad1-86cd3744f555" />
 - We need to user this URL to add a new Identity provider type as OpenID Connect under IAM-->Identity Providers then click ADD-Provider
