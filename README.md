@@ -254,9 +254,22 @@ we are configuring this policy for our new EKS Service role
 
 <img width="503" height="354" alt="image" src="https://github.com/user-attachments/assets/ead7b6b9-4aae-493d-93d5-286c4f49ea66" />
 
-- Finally we need to add our cluster name in the deployment under the commands section:
+- then we need to add our cluster name in the deployment under the commands section as well as a couple of more lines:
 
- <img width="847" height="133" alt="image" src="https://github.com/user-attachments/assets/4bd81345-d69c-43bd-91f2-20585d94e486" />
+<img width="836" height="173" alt="image" src="https://github.com/user-attachments/assets/2fc28680-b9c0-47aa-bbba-3918e2278254" />
+
+- Finally the autoscaler image version needs to match the kubernetes eks version in AWS
+
+- Check cluster version in the eks cluster section
+- 
+<img width="680" height="231" alt="image" src="https://github.com/user-attachments/assets/aef7fca2-1d65-4c11-aeee-5e9520b1e6f6" />
+
+- we can find the corresponding kubernetes-autoscaler version in the official Githug kubernetes/autoscaler page under tags
+
+<img width="540" height="48" alt="image" src="https://github.com/user-attachments/assets/7ffa93cf-14e7-4b8b-85b0-1d3dfcd93564" />
+
+
+
 
 
 
