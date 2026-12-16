@@ -206,19 +206,16 @@ Here we see our autoscaling group name, in our Node Group details
 - We need to user this URL to add a new Identity provider type as OpenID Connect under IAM-->Identity Providers then click ADD-Provider
 - make sure to paste the URL and set the audience
   <img width="1360" height="376" alt="image" src="https://github.com/user-attachments/assets/c5e8e5f7-940e-406d-89dc-3208ceaa8767" />
-- now we can create the new role for our kubernetes cluster as a Web Identity since a k8 is a third party service
+:white_check_mark: now we can create the new role for our kubernetes cluster as a Web Identity since a k8 is a third party service
   <img width="1124" height="528" alt="image" src="https://github.com/user-attachments/assets/f526810f-f4a4-4b48-8cb6-71c1143c012b" />
 - next attach our ClusterAutoscalerPolicy to our web identity role
 - name and create your new role
   <img width="1366" height="498" alt="image" src="https://github.com/user-attachments/assets/5541a3e7-b134-4f4d-9ea5-d9345ca11798" />
 
-
-
-
 :white_check_mark: Create custom policy with specific parameters from the custom-policy.json file. Make note of the permission we have in this policy related to EC2 instances. 
 <img width="1021" height="588" alt="image" src="https://github.com/user-attachments/assets/96039b1e-5fb6-4502-a189-b3209fbc401f" />
 
-
+- Now att
 :white_check_mark:
 
 :white_check_mark: Deploy Cluster Autscaler
