@@ -203,11 +203,14 @@ Here we see our autoscaling group name, in our Node Group details
 - We need to set up OIDC = OpenID Connect  which is a simple identity layer on top of OAuth 2.0
 - In our cluster info page, we can get the OpenID connect URL
 <img width="340" height="217" alt="image" src="https://github.com/user-attachments/assets/4bb24279-56ff-43af-8ad1-86cd3744f555" />
-- We need to user this URL to add a new Identity provider type as OpenID Connect under IAM-->Identity Providers then click ADD-Provider
+
+- We need to use this URL to add a new Identity provider type as OpenID Connect under IAM-->Identity Providers then click ADD-Provider
 - make sure to paste the URL and set the audience
   <img width="1360" height="376" alt="image" src="https://github.com/user-attachments/assets/c5e8e5f7-940e-406d-89dc-3208ceaa8767" />
+  
 :white_check_mark: now we can create the new role for our kubernetes cluster as a Web Identity since a k8 is a third party service
   <img width="1124" height="528" alt="image" src="https://github.com/user-attachments/assets/f526810f-f4a4-4b48-8cb6-71c1143c012b" />
+  
 - next attach our ClusterAutoscalerPolicy to our web identity role
 - name and create your new role
   <img width="1366" height="498" alt="image" src="https://github.com/user-attachments/assets/5541a3e7-b134-4f4d-9ea5-d9345ca11798" />
