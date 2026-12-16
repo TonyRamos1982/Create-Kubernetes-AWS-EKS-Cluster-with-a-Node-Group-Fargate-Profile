@@ -258,7 +258,7 @@ we are configuring this policy for our new EKS Service role
 
 <img width="836" height="173" alt="image" src="https://github.com/user-attachments/assets/2fc28680-b9c0-47aa-bbba-3918e2278254" />
 
-- Finally the autoscaler image version needs to match the kubernetes eks version in AWS
+- then the autoscaler image version needs to match the kubernetes eks version in AWS
 
 - Check cluster version in the eks cluster section
 - 
@@ -267,6 +267,13 @@ we are configuring this policy for our new EKS Service role
 - we can find the corresponding kubernetes-autoscaler version in the official Githug kubernetes/autoscaler page under tags
 
 <img width="540" height="48" alt="image" src="https://github.com/user-attachments/assets/7ffa93cf-14e7-4b8b-85b0-1d3dfcd93564" />
+
+- finally define the correct region where you cluster is running in AWS, in my case is us-east-2
+
+<img width="551" height="105" alt="image" src="https://github.com/user-attachments/assets/60c591b4-5230-4abb-8154-f336cc7c8e1e" />
+
+
+  
 
 
 
