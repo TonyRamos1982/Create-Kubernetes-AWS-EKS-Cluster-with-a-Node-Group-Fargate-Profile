@@ -325,11 +325,30 @@ we can also make note that the load balancer is deployed in the public subnet an
 ## 9️⃣ - Create Fargate IAM Role 🟠🪪
 - we can also create a Fargate Profile in addition to having a Node Group attached to a EKS cluster to host our worker nodes
 - first we need to create a Role for the Fargate pods/kubelets to be able to make calls to the AWS IAM
+- 
 :white_check_mark: Lets create a Role, Trusted web identity = AWS service and EKS Fargate PODS for use case
-- make note of the automatic attached policy and create
+- make note of the automatic attached policy 
 
+<img width="1103" height="554" alt="image" src="https://github.com/user-attachments/assets/98c93eaf-4359-4d4d-bff4-1a6a1020b275" />
+
+<img width="1016" height="228" alt="image" src="https://github.com/user-attachments/assets/4775642f-a3eb-4d0e-954a-481ce744e363" />
+
+name your role then create
 
 ## 🔟 - Create Fargate Profile 🟠👤
+- The Fargate Profile works as a selection rule for the creation of a pod. If a pod meets the specific criteria in our fargate profile definition it will be created in Fargate, otherwise it will be created in the Node Group.
+<img width="1017" height="506" alt="image" src="https://github.com/user-attachments/assets/c2ae7373-d0d5-45ba-aaad-2149b52ab7ec" />
+
+- make note of the role attached and the private subnets, the fargate pods will be created in the two private subnets in our new VPC even though the pods will be running in a different VPC managed by AWS
+
+<img width="948" height="449" alt="image" src="https://github.com/user-attachments/assets/a3d87d65-0913-4d79-8d5f-75f264aaceee" />
+
+<img width="448" height="440" alt="image" src="https://github.com/user-attachments/assets/1d17c94e-77bf-4b1a-9f99-647f7a1b8bde" />
+
+<img width="881" height="300" alt="image" src="https://github.com/user-attachments/assets/b58d03c4-085f-47fb-96ba-4012dcc9b48e" />
+
+
+
 
 ## 1️⃣1️⃣  Deploy an example application to EKS cluster using Fargate Profile 🟠 🏗️
 
