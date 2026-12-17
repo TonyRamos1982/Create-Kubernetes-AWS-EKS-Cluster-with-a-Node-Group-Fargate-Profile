@@ -279,19 +279,14 @@ $ kubectl apply -f cluster-autoscaler-autodiscover.yaml
 
 <img width="613" height="143" alt="image" src="https://github.com/user-attachments/assets/2d6d999f-a6ec-445f-8fe4-d735f15d438c" />
 
-- now the autoscaler is running in our cluster, we can check the pods
+- now the autoscaler is running in our cluster, we can check the pods and notice all of the extra pod processes running on the work nodes.
 
 ```bash
 $ kubectl get pod -n kube-sytem
 ```
+- We can also check a detailed output of the cluster-autoscaler pod to see on which node our autoscaler is running and logs are available for inspection as well. 
 
-
-
-
-
-
-
-
+<img width="1054" height="305" alt="image" src="https://github.com/user-attachments/assets/27d52a33-c8f6-4bfa-a229-7e75670e5256" />
 
 ## 8️⃣ - Deploy a sample application to EKS cluster 🖥️
 
