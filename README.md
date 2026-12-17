@@ -290,6 +290,8 @@ $ kubectl get pod -n kube-sytem
 
 ## 8️⃣ - Deploy a sample application to EKS cluster 🖥️
 
+- Now that we have a EKS cluster up and running with worker nodes we can deploy an application pod and service
+- we will deploy a simple nginx application that has an UI and we can configure external access via the browser through AWS 
 
 ## 9️⃣ - Create Fargate IAM Role 🟠🪪
 
