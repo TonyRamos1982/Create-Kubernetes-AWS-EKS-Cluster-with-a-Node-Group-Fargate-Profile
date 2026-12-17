@@ -323,6 +323,11 @@ we can also make note that the load balancer is deployed in the public subnet an
 - now if we decrease the number of nginx deployments, then number of nodes will go back down to two
 
 ## 9️⃣ - Create Fargate IAM Role 🟠🪪
+- we can also create a Fargate Profile in addition to having a Node Group attached to a EKS cluster to host our worker nodes
+- first we need to create a Role for the Fargate pods/kubelets to be able to make calls to the AWS IAM
+:white_check_mark: Lets create a Role, Trusted web identity = AWS service and EKS Fargate PODS for use case
+- make note of the automatic attached policy and create
+
 
 ## 🔟 - Create Fargate Profile 🟠👤
 
