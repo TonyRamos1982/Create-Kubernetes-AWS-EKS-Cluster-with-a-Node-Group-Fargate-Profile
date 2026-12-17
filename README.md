@@ -343,9 +343,12 @@ name your role then create
 
 <img width="948" height="449" alt="image" src="https://github.com/user-attachments/assets/a3d87d65-0913-4d79-8d5f-75f264aaceee" />
 
-also we can see the tags 
+- also we can see the POD selector and tags, which is the way the POD selection will happen once a Pod is created.
+- If the pod is in the namespace = DEV and we can also use the tags profile: fargate, that particular pod will be launched inside the Fargate profile
 
 <img width="448" height="440" alt="image" src="https://github.com/user-attachments/assets/1d17c94e-77bf-4b1a-9f99-647f7a1b8bde" />
+
+- Node Group and Fargate can used depending on the use case, stafulsets as databases and pods with daemonSets can be deployed in a Node Group, and stateless apps can be deployed in Fargate
 
 <img width="881" height="300" alt="image" src="https://github.com/user-attachments/assets/b58d03c4-085f-47fb-96ba-4012dcc9b48e" />
 
