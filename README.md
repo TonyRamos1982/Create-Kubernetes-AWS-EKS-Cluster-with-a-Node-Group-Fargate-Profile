@@ -343,6 +343,8 @@ name your role then create
 
 <img width="948" height="449" alt="image" src="https://github.com/user-attachments/assets/a3d87d65-0913-4d79-8d5f-75f264aaceee" />
 
+also we can see the tags 
+
 <img width="448" height="440" alt="image" src="https://github.com/user-attachments/assets/1d17c94e-77bf-4b1a-9f99-647f7a1b8bde" />
 
 <img width="881" height="300" alt="image" src="https://github.com/user-attachments/assets/b58d03c4-085f-47fb-96ba-4012dcc9b48e" />
