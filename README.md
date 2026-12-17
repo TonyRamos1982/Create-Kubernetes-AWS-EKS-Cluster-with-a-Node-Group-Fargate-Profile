@@ -306,6 +306,18 @@ $ kubectl get pod -n kube-sytem
 
   <img width="1512" height="299" alt="image" src="https://github.com/user-attachments/assets/216ff0c8-2ead-4cd5-b91a-45aba75b6c13" />
 
+we can also make note that the load balancer is deployed in the public subnet and our services in the private subnets
+
+<img width="870" height="769" alt="image" src="https://github.com/user-attachments/assets/a6f9d2da-2e63-4030-8c6d-02463bd048c6" />
+
+:white_check_mark: Now we can test our autoscaler in action by increasing the number of nginx deployments
+
+ - first lets change the number of replicas in our nginx deployment from 1 to 20
+ - the number of pods increase to 20 and the number of node inscreased to 3 which is the maximum allowed in our AWS autoscaling group
+
+<img width="692" height="467" alt="image" src="https://github.com/user-attachments/assets/939f2870-40e1-452a-ba80-1f8356eeac3b" />
+
+- now if we decrease the number of nginx deployments, then number of nodes will go back down to two
 
 ## 9️⃣ - Create Fargate IAM Role 🟠🪪
 
