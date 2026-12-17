@@ -291,7 +291,21 @@ $ kubectl get pod -n kube-sytem
 ## 8️⃣ - Deploy a sample application to EKS cluster 🖥️
 
 - Now that we have a EKS cluster up and running with worker nodes we can deploy an application pod and service
-- we will deploy a simple nginx application that has an UI and we can configure external access via the browser through AWS 
+- we will deploy a simple nginx application that has an UI and we can configure external access via the browser through AWS
+- we will set up an external service which will have an cloud native AWS load balancer attached to it for external access
+
+<img width="973" height="628" alt="image" src="https://github.com/user-attachments/assets/acc135ff-10c7-4779-9215-7b5179bd69a0" />
+
+- when we create the nginx and its external service deployment, an load balancer will automatically be created in AWS
+
+  <img width="1034" height="164" alt="image" src="https://github.com/user-attachments/assets/1e70c58b-ac5b-4688-81a7-6af17c0a6358" />
+
+- when we check the details of the service we see the load balancer DNS which is the address we can use to reach our NGINX UI via the browser
+- make note this will be an unsecured connection using http port 80 not https port 443
+- we can also see our node port 31012 which get forwarded to the service port 80 ----> then to the pod port which is also port 80
+
+  <img width="1512" height="299" alt="image" src="https://github.com/user-attachments/assets/216ff0c8-2ead-4cd5-b91a-45aba75b6c13" />
+
 
 ## 9️⃣ - Create Fargate IAM Role 🟠🪪
 
