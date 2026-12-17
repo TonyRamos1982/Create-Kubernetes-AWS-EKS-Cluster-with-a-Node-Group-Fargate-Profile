@@ -352,10 +352,19 @@ name your role then create
 
 <img width="881" height="300" alt="image" src="https://github.com/user-attachments/assets/b58d03c4-085f-47fb-96ba-4012dcc9b48e" />
 
-
-
-
 ## 1️⃣1️⃣  Deploy an example application to EKS cluster using Fargate Profile 🟠 🏗️
+
+- now lets create another Nginx deployment in our Fargate profile, according to the Pod selector rules, which will be the pod being launched in the namespace= Dev with the labels profile=fargate
+
+```bash
+$ kubectl create ns dev
+
+$ kubectl apply -f nginx-config.yaml
+```
+<img width="1045" height="216" alt="image" src="https://github.com/user-attachments/assets/d37d83eb-e4c7-4ea3-a7d9-89d06e8ebba4" />
+
+
+- Now we see our ngnix-dev pod was created inside the DEV namespace and we see a new Fargate node was created for our pod. 
 
 
 
