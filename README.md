@@ -20,6 +20,9 @@ Create EKS cluster (Control Plane Nodes). Create Node Group for Worker Nodes and
 - Create Fargate Profile 
 - Deploy sample application to EKS cluster using Fargate Profile
 
+<img width="1100" height="512" alt="image" src="https://github.com/user-attachments/assets/d926c136-5410-4d45-95e8-3553b2f73bbe" />
+
+
 ## 1️⃣ - Create EKS IAM Role 🪪
 
 <img width="1173" height="512" alt="image" src="https://github.com/user-attachments/assets/482ed581-3884-4879-88a0-dc8b5df159e5" />
